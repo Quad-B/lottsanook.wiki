@@ -1,15 +1,15 @@
 Welcome to the lottsanook wiki!
 
-มีลิงค์ API ดังต่อไปนี้
+มี API ดังต่อไปนี้
 
-* index.php
-* index2.php
-* god.php
-* gdpy.php
-* subfolder lastlot or lastlot.php
-* checklottery.php
-* finddol.php
-* getchit.php
-* viewlot.php
-* viewlot_gold.php
-* viewlo.php
+* index.php (เช็คสลากฯตามวันที่)
+* index2.php (เช็คสลากฯตามวันที่)
+* god.php (เช็ควันที่ออกสลากฯ)
+* gdpy.php (เช็ควันที่ออกสลากฯตามปี)
+* subfolder lastlot or lastlot.php (เช็ครางวัลที่หนึ่ง,สองตัวท้าย,สามตัวท้าย,สามตัวหน้าของสลากฯที่ออกล่าสุด)
+* checklottery.php (เช็คเลขที่ออกตามวันที่สลากฯออก)
+* finddol.php (หาจำนวนครั้งที่ออกด้วยเลข)
+* getchit.php (ดึงรูปภาพเลขเด็ดของสลากฯที่จะออก)
+* viewlot.php (เว็บสำหรับสรุปสลากฯออกของวันนั้นๆ)
+* viewlot_gold.php (เว็บสำหรับสรุปราคาทองและสลากฯที่ออกของวันนั้นๆ)
+* viewlo.php (ดึงรูปภาพเลขเด็ดของสลากฯที่จะออก)
